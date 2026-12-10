@@ -1,0 +1,6 @@
+{
+  "name": "VoxCPM2 Audio API",
+  "description": "API e estúdio de síntese de voz (Text-to-Speech) de alta qualidade com suporte a múltiplas vozes e vozes desenhadas, incluindo Feminina Acolhedora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
